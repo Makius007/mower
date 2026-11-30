@@ -19,6 +19,12 @@ install(
   DESTINATION lib/${PROJECT_NAME}
 )
 
+install(
+  PROGRAMS scripts/grass_detector.py scripts/mowing_node.py scripts/drive_node.py scripts/tag_feedback_node.py scripts/esp_bridge.py
+  DESTINATION lib/${PROJECT_NAME}
+)
+
+
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
   # the following line skips the linter which checks for copyrights
